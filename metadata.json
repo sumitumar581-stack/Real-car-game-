@@ -1,0 +1,6 @@
+{
+  "name": "Bharat Drive",
+  "description": "Indian City Driving – Open World. Explore 14 districts, drive 20 vehicles, customize in the garage, and complete 9 mission modes with dynamic weather and day/night cycle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
